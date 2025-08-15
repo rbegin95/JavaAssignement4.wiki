@@ -6,7 +6,6 @@ A lightweight Java app that drills CSS/HTML/JS flashcards.
 - [[Installation]] (macOS, Windows, Linux)  
 - [[Screenshots]] (UI & demo)  
 - [[Troubleshooting]] (Gatekeeper, Java, damaged app)  
-- [[Build from source]] (compile JAR, create .app/.dmg)
 
 ## What is it?
 DevQuiz is a simple desktop app written in **Java** (not a website) that shows short flashcards for CSS, HTML, and JavaScript. It runs as a `.jar` or as a macOS `.app` bundle.
